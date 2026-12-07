@@ -1,0 +1,13 @@
+cohort,aggregation,metric,estimate,ci95_low,ci95_high,n_patients,ci_method
+Full cohort,Majority vote,balanced_accuracy,0.5055555555555555,0.3314814814814815,0.6741203703703696,31,patient-level class-stratified bootstrap
+Full cohort,Probability average,balanced_accuracy,0.4666666666666666,0.2981481481481482,0.6370370370370371,31,patient-level class-stratified bootstrap
+Full cohort,Spectrum level,balanced_accuracy,0.471802662037037,0.3621887659143518,0.5809246600115741,31,not computed (dependent spectra)
+Male only,Majority vote,balanced_accuracy,0.3444444444444444,0.1666666666666666,0.5555555555555555,18,patient-level class-stratified bootstrap
+Male only,Probability average,balanced_accuracy,0.3444444444444444,0.1666666666666666,0.5555555555555555,18,patient-level class-stratified bootstrap
+Male only,Spectrum level,balanced_accuracy,0.3361111111111111,0.2024273003472222,0.4892415364583332,18,not computed (dependent spectra)
+Common age,Majority vote,balanced_accuracy,0.4222222222222222,0.2333333333333333,0.6111111111111112,14,patient-level class-stratified bootstrap
+Common age,Probability average,balanced_accuracy,0.4222222222222222,0.2333333333333333,0.6111111111111112,14,patient-level class-stratified bootstrap
+Common age,Spectrum level,balanced_accuracy,0.3629340277777778,0.2374110243055555,0.471531032986111,14,not computed (dependent spectra)
+Male + common age,Majority vote,balanced_accuracy,0.2777777777777777,0.0,0.5555555555555555,8,patient-level class-stratified bootstrap
+Male + common age,Probability average,balanced_accuracy,0.2777777777777777,0.0,0.5555555555555555,8,patient-level class-stratified bootstrap
+Male + common age,Spectrum level,balanced_accuracy,0.243923611111111,0.1006944444444444,0.4166666666666667,8,not computed (dependent spectra)
