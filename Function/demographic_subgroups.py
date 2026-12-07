@@ -37,7 +37,7 @@ METADATA_FILE = PROJECT/"data.xlsx"
 SPECTRA_FILE = sub("data")/"preprocessed_from_pixel.pkl"
 OUTPUT_DIR = sub("demographic/S26")
 RUN_MODE = 'train'     # 'train' or 'plots_only' (uses this script's saved OOF CSVs)
-N_PCA = 7
+N_PCA = 8
 N_BOOTSTRAP = 10000
 RANDOM_SEED = 42
 SHOW_FIGURES = False
@@ -586,6 +586,10 @@ def main():
         spectra, spectral_cols = load_spectra()
         check_metadata_alignment(metadata,spectra)
     else:
+        with (OUTPUT_DIR / "analysis_notes.json").open(encoding="utf-8") as handle:
+            saved_protocol = json.load(handle)
+        if saved_protocol.get("n_pca") != N_PCA:
+            raise ValueError("Stored predictions use a different or unspecified PCA rank. Run training before plotting.")
         spectra = spectral_cols = None
 
     results={}
@@ -612,7 +616,8 @@ def main():
     class_df.to_csv(OUTPUT_DIR/'class_specific_sensitivity_exact95.csv',index=False)
     with open(OUTPUT_DIR/'analysis_notes.json','w',encoding='utf-8') as handle:
         json.dump({'source':'Original age- and sex-stratified sensitivity script',
-                   'model':'LOPO / training-only StandardScaler / PCA(7, auto, seed 42) / LDA(lsqr, shrinkage auto)',
+                   'model':f'LOPO / training-only StandardScaler / PCA({N_PCA}, auto, seed {RANDOM_SEED}) / LDA(lsqr, shrinkage auto)',
+                   'n_pca':N_PCA,
                    'cohorts':list(cohorts),'common_age_range':age_label,
                    'bootstrap':f'{N_BOOTSTRAP:,} class-stratified bootstrap draws of independent patients',
                    'class_sensitivity_ci':'Clopper-Pearson two-sided exact 95%',

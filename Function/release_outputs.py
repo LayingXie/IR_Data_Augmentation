@@ -28,6 +28,7 @@ PUBLIC_TABLES = {
     "statistics/ablation_native_dose_by_seed.csv": "Figure_S23_quantity_metrics.csv",
     "statistics/sensitivity/Metrics.csv": "Figure_S23_sensitivity_metrics.csv",
     "statistics/global_separability.csv": "Figure_04_global_separability.csv",
+    "figures/SI/Figure_S26/source_data/Panel_A.csv": "Figure_S26_stratified_performance.csv",
     "demographic/S27/fig6_demographic_control_summary.csv": "Figure_S27_restricted_cohort_metrics.csv",
     "demographic/S25/classification_performance_all_levels.csv": "Figure_S25_feature_comparison.csv",
     "tables/Table_S7_demographic_only.csv": "Table_S7_demographic_only.csv",
