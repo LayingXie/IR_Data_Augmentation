@@ -39,6 +39,3 @@ For citation, use the manuscript title and the bibliographic details of the vers
 
 The figures in `Pictures/` were rerendered from the verified experimental outputs using the author notebooks and the V4 manuscript and supplement artwork as visual references. Figure panels and notebook previews use the same plotting code. Color scales, diagnostic labels and figure legends follow the corresponding author figure. The renderers use the available local fonts and draw each figure directly from its computed data.
 
-## Verification notes
-
-The declared seven-PC analysis in Figure S26 yields a full-cohort majority-vote BA of 0.433. The archived full-cohort calls giving BA 0.506 agree with all 31 calls from the separate eight-PC baseline. The notebook follows the seven-PC specification in the supplementary methods. The separate verification report also lists historical Figure S27 differences for two full-cohort augmentation arms.
