@@ -1,0 +1,39 @@
+{
+  "raw_header": "pandas default header row",
+  "fingerprint": [
+    1000,
+    1700
+  ],
+  "ch": [
+    2820,
+    3000
+  ],
+  "snip_iterations": [
+    70,
+    50
+  ],
+  "snip_smoothing_window": 3,
+  "savgol_window": 17,
+  "savgol_order": 5,
+  "norm": "vector",
+  "join_order": [
+    "ch",
+    "fingerprint"
+  ],
+  "spatial_shape": [
+    64,
+    64
+  ],
+  "pooling_shape": [
+    4,
+    4
+  ],
+  "metadata_join_column": "1_filename",
+  "class_column": "label of cancer subtypes4",
+  "classes": [
+    1,
+    2,
+    5
+  ],
+  "fft_cutoff_cycles_per_index": 0.05
+}

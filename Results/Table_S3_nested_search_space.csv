@@ -1,0 +1,18 @@
+method,parameter,options
+aug1,pseudo_patients_per_class,"[""16.0"", ""8.0"", ""32.0""]"
+aug1,generated_per_class,"[""4096"", ""2048"", ""8192""]"
+aug1,source_patients_per_mix,"[""2.0""]"
+aug1,weight_bounds,"[""[0.3, 0.7]"", ""[0.2, 0.8]""]"
+aug2,pseudo_patients_per_class,"[""16.0"", ""8.0"", ""32.0""]"
+aug2,generated_per_class,"[""256"", ""128"", ""512""]"
+aug2,source_patients_per_mix,"[""2.0"", ""3.0"", ""4.0""]"
+aug2,pool_size,"[""16.0"", ""8.0"", ""4.0"", ""32.0""]"
+aug2,prototypes_per_patient,"[""16.0""]"
+aug2,dirichlet_alpha,"[""0.6"", ""0.2""]"
+aug3,generated_per_class,"[""3000"", ""1000""]"
+aug3,noise_scale,"[""0.6"", ""0.3"", ""0.8""]"
+aug3,generation_PCs,"[""8.0"", ""5.0""]"
+all,Stage 2 classification PCs,"[8, 3, 5, 7]"
+all,LDA solver and shrinkage,LSQR; automatic
+pooling,Independent pool size and prototypes per patient,"[16, 16]"
+pooling,Aug2-matched settings,Inherited measured prototypes and rank

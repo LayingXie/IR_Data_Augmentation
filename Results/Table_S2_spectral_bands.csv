@@ -1,0 +1,9 @@
+band,nominal_cm1,lower_cm1,upper_cm1,tentative_assignment
+PO2_1080,1080,1060,1100,Symmetric phosphate stretching with overlapping C–O vibrations
+PO2_1235,1235,1210,1260,Antisymmetric phosphate stretching
+CH_1450,1450,1430,1480,CH₂ and CH₃ deformation
+Amide_II,1545,1500,1580,Amide II (N–H bending and C–N stretching)
+Amide_I,1650,1600,1700,Amide I (mainly C=O stretching)
+CH2_sym,2850,2830,2870,Symmetric CH₂ stretching
+CH2_asym,2920,2895,2935,Antisymmetric CH₂ stretching
+CH3_asym,2960,2940,2980,Antisymmetric CH₃ stretching

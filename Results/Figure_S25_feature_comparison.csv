@@ -1,0 +1,10 @@
+model,model_label,level,level_label,balanced_accuracy,ci_low,ci_high,n_predictions
+demographic,Sex + age data,spectrum,Spectrum level,0.5166666666666667,0.3888888888888889,0.6222222222222222,7936
+demographic,Sex + age data,patient,Patient level,0.5166666666666667,0.3888888888888889,0.6222222222222222,31
+demographic,Sex + age data,probability,Probability average,0.5166666666666667,0.3888888888888889,0.6222222222222222,31
+spectral,Spectral data,spectrum,Spectrum level,0.471802662037037,0.3602047434444895,0.5819965524384468,7936
+spectral,Spectral data,patient,Patient level,0.5055555555555555,0.3269561688311688,0.6773863636363636,31
+spectral,Spectral data,probability,Probability average,0.4666666666666666,0.2929563492063491,0.6461858974358972,31
+combined,Combined data,spectrum,Spectrum level,0.4907986111111111,0.3607975260416667,0.6162215009701797,7936
+combined,Combined data,patient,Patient level,0.4925925925925926,0.3425694444444445,0.6388888888888888,31
+combined,Combined data,probability,Probability average,0.4925925925925926,0.3425694444444445,0.6388888888888888,31

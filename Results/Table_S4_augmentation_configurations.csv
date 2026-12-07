@@ -1,0 +1,21 @@
+method,configuration,pseudo_patients_per_class,generated_per_class,source_patients_per_mix,weight_bounds,pool_size,prototypes_per_patient,dirichlet_alpha,noise_scale,generation_PCs,classifier_PCs,reference
+aug1,aug1_ref,16.0,4096,2.0,"[0.3, 0.7]",,,,,,8,True
+aug2,aug2_ref,16.0,256,2.0,,16.0,16.0,0.6,,,8,True
+aug3,aug3_ref,,3000,,,,,,0.6,8.0,8,True
+aug1,aug1_weight_wide,16.0,4096,2.0,"[0.2, 0.8]",,,,,,8,False
+aug2,aug2_pool8,16.0,256,2.0,,8.0,16.0,0.6,,,8,False
+aug3,aug3_scale03,,3000,,,,,,0.3,8.0,8,False
+aug1,aug1_n8,8.0,2048,2.0,"[0.3, 0.7]",,,,,,8,False
+aug1,aug1_n32,32.0,8192,2.0,"[0.3, 0.7]",,,,,,8,False
+aug2,aug2_alpha02,16.0,256,2.0,,16.0,16.0,0.2,,,8,False
+aug2,aug2_pool8_alpha02,16.0,256,2.0,,8.0,16.0,0.2,,,8,False
+aug3,aug3_n1000,,1000,,,,,,0.6,8.0,8,False
+aug3,aug3_scale03_n1000,,1000,,,,,,0.3,8.0,8,False
+aug2,aug2_n8,8.0,128,2.0,,16.0,16.0,0.6,,,8,False
+aug2,aug2_n32,32.0,512,2.0,,16.0,16.0,0.6,,,8,False
+aug2,aug2_mix3,16.0,256,3.0,,16.0,16.0,0.6,,,8,False
+aug2,aug2_mix4,16.0,256,4.0,,16.0,16.0,0.6,,,8,False
+aug2,aug2_P4,16.0,256,2.0,,4.0,16.0,0.6,,,8,False
+aug2,aug2_P32,16.0,256,2.0,,32.0,16.0,0.6,,,8,False
+aug3,aug3_pc5,,3000,,,,,,0.6,5.0,8,False
+aug3,aug3_scale08,,3000,,,,,,0.8,8.0,8,False

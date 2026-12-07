@@ -1,0 +1,273 @@
+{
+  "specs": {
+    "baseline_ref": {
+      "method": "baseline",
+      "params": {},
+      "reference": true
+    },
+    "aug1_ref": {
+      "method": "aug1",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "weight_bounds": [
+          0.3,
+          0.7
+        ]
+      },
+      "reference": true
+    },
+    "aug2_ref": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": true
+    },
+    "aug3_ref": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 3000,
+        "noise_scale": 0.6,
+        "n_components": 8
+      },
+      "reference": true
+    },
+    "aug1_weight_wide": {
+      "method": "aug1",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "weight_bounds": [
+          0.2,
+          0.8
+        ]
+      },
+      "reference": false
+    },
+    "aug2_pool8": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 8,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug3_scale03": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 3000,
+        "noise_scale": 0.3,
+        "n_components": 8
+      },
+      "reference": false
+    },
+    "aug1_n8": {
+      "method": "aug1",
+      "params": {
+        "n_pseudo": 8,
+        "n_mix": 2,
+        "weight_bounds": [
+          0.3,
+          0.7
+        ]
+      },
+      "reference": false
+    },
+    "aug1_n32": {
+      "method": "aug1",
+      "params": {
+        "n_pseudo": 32,
+        "n_mix": 2,
+        "weight_bounds": [
+          0.3,
+          0.7
+        ]
+      },
+      "reference": false
+    },
+    "aug2_alpha02": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.2
+      },
+      "reference": false
+    },
+    "aug2_pool8_alpha02": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 8,
+        "K": 16,
+        "alpha": 0.2
+      },
+      "reference": false
+    },
+    "aug3_n1000": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 1000,
+        "noise_scale": 0.6,
+        "n_components": 8
+      },
+      "reference": false
+    },
+    "aug3_scale03_n1000": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 1000,
+        "noise_scale": 0.3,
+        "n_components": 8
+      },
+      "reference": false
+    },
+    "aug2_n8": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 8,
+        "n_mix": 2,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug2_n32": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 32,
+        "n_mix": 2,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug2_mix3": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 3,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug2_mix4": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 4,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug2_P4": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 4,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug2_P32": {
+      "method": "aug2",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 32,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    },
+    "aug3_pc5": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 3000,
+        "noise_scale": 0.6,
+        "n_components": 5
+      },
+      "reference": false
+    },
+    "aug3_scale08": {
+      "method": "aug3",
+      "params": {
+        "n_synth": 3000,
+        "noise_scale": 0.8,
+        "n_components": 8
+      },
+      "reference": false
+    },
+    "emsc_original": {
+      "method": "emsc",
+      "params": {
+        "emsc": "original"
+      },
+      "reference": false
+    },
+    "pool_ref": {
+      "method": "pool",
+      "params": {
+        "n_pseudo": 16,
+        "n_mix": 2,
+        "pool_size": 16,
+        "K": 16,
+        "alpha": 0.6
+      },
+      "reference": false
+    }
+  },
+  "references": {
+    "baseline": "baseline_ref",
+    "emsc": "emsc_original",
+    "pool": "pool_ref",
+    "aug1": "aug1_ref",
+    "aug2": "aug2_ref",
+    "aug3": "aug3_ref"
+  },
+  "seed_rules": {
+    "inner_split": "42+outer_fold fixed",
+    "inner_fits": "seed+1000+10009*outer_fold+inner_fold",
+    "outer_fits": "seed+outer_fold"
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "classifiers": [
+    8,
+    3,
+    5,
+    7
+  ],
+  "aggregation": "majority",
+  "selection": "Stage 1 ranks eligible augmentation candidates at classification PC8. Stage 2 ranks PC8,3,5,7 for the Stage 1 winner alone. PCA-only uses reference configurations for the same PC search.",
+  "tie_break": "Highest inner OOF BA, highest inner OOF macro-F1, frozen configuration order, PC order 8,3,5,7 (scores rounded to 14 decimals)."
+}
